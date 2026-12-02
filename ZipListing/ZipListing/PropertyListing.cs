@@ -2,12 +2,12 @@ using System.Text.Json;
 
 namespace ZipListing;
 
-public sealed class ListingJsonLoader
+public sealed class PropertyListing : IPropertyListing
 {
     private static readonly JsonSerializerOptions SerializerOptions = new(JsonSerializerDefaults.Web);
     private readonly string _filePath;
 
-    public ListingJsonLoader(IHostEnvironment hostEnvironment)
+    public PropertyListing(IHostEnvironment hostEnvironment)
     {
         _filePath = Path.Combine(hostEnvironment.ContentRootPath, "sample_listings.json");
     }
