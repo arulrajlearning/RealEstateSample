@@ -1,0 +1,28 @@
+# .NET build and test output
+**/bin/
+**/obj/
+**/TestResults/
+**/coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# Visual Studio and user-specific settings
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# JavaScript dependencies and build output
+**/node_modules/
+**/dist/
+
+# Operating system files
+Thumbs.db
+.DS_Store
